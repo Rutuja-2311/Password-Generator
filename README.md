@@ -14,5 +14,7 @@ Fully responsive design
 🛠️ Technologies Used
 
 HTML – Structure of the web app
+
 CSS – Styling and layout
+
 JavaScript – Logic for password generation
